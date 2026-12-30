@@ -1,6 +1,6 @@
 # Fusuma Gestures for Linux (X11 & Wayland)
 
-리눅스 민트(Cinnamon), 우분투, 데비안 등의 **X11 및 Wayland(GNOME, KDE Plasma)** 환경에서 맥북 스타일의 멀티 터치 제스처([Fusuma](https://github.com/iberianpig/fusuma))를 한 번에 설치하고 설정하는 스크립트입니다.
+리눅스 민트(Cinnamon), 우분투, 데비안 등의 **X11 및 Wayland(GNOME, KDE Plasma)** 환경에서 멀티 터치 제스처([Fusuma](https://github.com/iberianpig/fusuma))를 한 번에 설치하고 설정하는 스크립트입니다. 제미나이와 함께 만들었습니다.개인적인 멀티 터치 제스처 설정(config.yaml)과 함께 보관하는 곳입니다.
 
 `fusuma-plugin-sendkey`와 `/dev/uinput` 권한 규칙을 적용하여 X11과 Wayland 모두에서 동일한 설정으로 작동합니다.
 
