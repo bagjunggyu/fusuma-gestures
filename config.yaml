@@ -1,0 +1,34 @@
+swipe:
+  3:
+    left:
+      sendkey: 'LEFTALT+LEFT'
+    right:
+      sendkey: 'LEFTALT+RIGHT'
+    up:
+      sendkey: 'LEFTALT+W'
+    down:
+      sendkey: 'LEFTALT+Q'
+  4:
+    left:
+      sendkey: 'LEFTCTRL+LEFTSHIFT+TAB'
+    right:
+      sendkey: 'LEFTCTRL+TAB'
+    up:
+      sendkey: 'LEFTMETA+W'
+    down:
+      sendkey: 'LEFTCTRL+W'
+
+pinch:
+  2:
+    in:
+      sendkey: 'LEFTCTRL+MINUS'
+    out:
+      sendkey: 'LEFTCTRL+EQUAL'
+
+threshold:
+  swipe: 0.4
+  pinch: 0.5
+
+interval:
+  swipe: 0.8
+  pinch: 0.5
