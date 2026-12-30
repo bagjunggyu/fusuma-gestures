@@ -7,11 +7,10 @@
 ## 🚀 빠른 설치 (Quick Start)
 
 터미널을 열고 저장소를 클론한 뒤 설치 스크립트를 실행합니다.
+설치 스크립트가 완료되면 재부팅(또는 로그아웃 후 다시 로그인)해 주세요.
+(input 그룹 및 udev 권한 적용을 위해 재부팅이 필요합니다.)
 
 ```bash
 git clone https://github.com/bagjunggyu/fusuma-gestures
 cd fusuma-gestures
 chmod +x fusuma.sh && ./fusuma.sh
-
-설치 스크립트가 완료되면 재부팅(또는 로그아웃 후 다시 로그인)해 주세요.
-(input 그룹 및 udev 권한 적용을 위해 재부팅이 필요합니다.)
