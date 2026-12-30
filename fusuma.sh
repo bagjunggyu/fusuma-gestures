@@ -3,7 +3,7 @@
 # 1. 패키지 의존성 정리 및 필수 패키지 설치
 sudo apt update
 sudo apt install -f -y
-sudo apt install libinput-tools ruby -y
+sudo apt install libinput-tools ruby ruby-dev -y
 
 # 2. input 그룹에 현재 사용자 추가 및 /dev/uinput 권한 설정 (Wayland 필수)
 sudo gpasswd -a "$USER" input
