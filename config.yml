@@ -21,14 +21,16 @@ swipe:
 pinch:
   2:
     in:
-      sendkey: 'LEFTCTRL+MINUS'
+      end:
+        sendkey: 'LEFTCTRL+MINUS'
     out:
-      sendkey: 'LEFTCTRL+EQUAL'
+      end:
+        sendkey: 'LEFTCTRL+EQUAL'
 
 threshold:
   swipe: 0.4
-  pinch: 0.5
+  pinch: 0.25
 
 interval:
   swipe: 0.8
-  pinch: 0.5
+  pinch: 0.2
